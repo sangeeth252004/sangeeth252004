@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>Building and improving full-stack web applications using the MERN stack, focusing on clean UI, REST APIs, and scalable backend logic.<br><br>🤝 I’m looking to collaborate on<br>Open-source projects, frontend-heavy products, and full-stack applications where I can contribute to real features and learn best practices.<br><br>🧠 I’m looking for help with<br>Advanced frontend performance optimization, production-level React patterns, and real-world project architecture.<br><br>🌱 I’m currently learning<br>Next.js, Firebase, modern frontend workflows, and improving backend design for scalable applications.
+🔭 I’m currently working on<br>Building and improving full-stack web applications using the MERN stack, focusing on clean UI, REST APIs, and scalable backend logic.<br><br>🤝 I’m looking to collaborate on<br>Open-source projects, frontend-heavy products, and full-stack applications where I can contribute to real features and learn best practices.<br><br>🧠 I’m looking for help with<br>Advanced frontend performance optimization, production-level React patterns, and real-world project architecture.<br><br>🌱 I’m currently learning<br>Next.js, Firebase, modern frontend workflows, and improving backend design for scalable applications.  
 
 
 ## 🌐 Socials:
